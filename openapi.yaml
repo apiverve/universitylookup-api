@@ -32,7 +32,10 @@ paths:
           schema:
             type: string
           required: false
-          description: University name or words from it; US abbreviations match too
+          description: >-
+            University name or words from it; abbreviations such as NYU, UCL or
+            KAIST match too. The best match ranks first: University of Oxford
+            before Oxford Brookes
           example: Stanford
         - name: domain
           in: query
