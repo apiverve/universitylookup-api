@@ -1,0 +1,16 @@
+name: apiverve_universitylookup
+description: "University Lookup is a university search and academic domain API covering about 12,000 institutions worldwide. Search by name and country, or pass a domain or email address to learn whether it belongs to a university, and for US institutions get IPEDS details such as control, level and highest degree, while paid plans add enrollment, admission rate and tuition."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/universitylookup?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/universitylookup-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
