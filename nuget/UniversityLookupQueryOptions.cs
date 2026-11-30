@@ -11,7 +11,7 @@ namespace APIVerve.API.UniversityLookup
     public class UniversityLookupQueryOptions
     {
         /// <summary>
-        /// University name or words from it; US abbreviations match too
+        /// University name or words from it; abbreviations such as NYU, UCL or KAIST match too. The best match ranks first: University of Oxford before Oxford Brookes
         /// </summary>
         [JsonProperty("name")]
         public string Name { get; set; }
