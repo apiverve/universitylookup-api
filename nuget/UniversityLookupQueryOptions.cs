@@ -41,7 +41,7 @@ namespace APIVerve.API.UniversityLookup
         public string State { get; set; }
 
         /// <summary>
-        /// Maximum universities to return (1-50)
+        /// Maximum universities to return (1-50); free plans get up to 5
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
