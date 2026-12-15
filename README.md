@@ -1,6 +1,6 @@
 # [University Lookup API](https://apiverve.com/marketplace/universitylookup?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-University Lookup is a university search and academic domain API covering about 12,000 institutions worldwide. Search by name and country, or pass a domain or email address to learn whether it belongs to a university, and for US institutions get IPEDS details such as control, level and highest degree, while paid plans add enrollment, admission rate and tuition.
+University Lookup is a university search and academic domain API covering about 12,000 institutions worldwide. Search by name and country, or pass a domain or email address to learn whether it belongs to a university, and for US institutions get IPEDS details such as control, level and highest degree, while paid plans add enrollment, admission rate and tuition. Searches return up to 5 results per call on the Free plan and up to 50 on paid plans.
 
 The University Lookup API provides a simple, reliable way to integrate university lookup functionality into your applications. Built for developers who need production-ready university lookup capabilities without the complexity of building from scratch.
 

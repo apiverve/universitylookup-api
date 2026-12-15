@@ -6,7 +6,8 @@ info:
     about 12,000 institutions worldwide. Search by name and country, or pass a
     domain or email address to learn whether it belongs to a university, and for
     US institutions get IPEDS details such as control, level and highest degree,
-    while paid plans add enrollment, admission rate and tuition.
+    while paid plans add enrollment, admission rate and tuition. Searches return
+    up to 5 results per call on the Free plan and up to 50 on paid plans.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -72,7 +73,7 @@ paths:
           schema:
             type: integer
           required: false
-          description: Maximum universities to return (1-50)
+          description: Maximum universities to return (1-50); free plans get up to 5
           example: 10
       responses:
         '200':
