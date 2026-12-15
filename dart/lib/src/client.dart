@@ -54,7 +54,7 @@ final _formatPatterns = {
 /// * [email] - Email address to check; its domain is used [maxLength: 320, format: email]
 /// * [country] - Country name or two-letter code [maxLength: 60]
 /// * [state] - State or province (two-letter code in the US) [maxLength: 60]
-/// * [limit] - Maximum universities to return (1-50) [min: 1, max: 50]
+/// * [limit] - Maximum universities to return (1-50); free plans get up to 5 [min: 1, max: 50]
 class UniversitylookupClient {
   final String apiKey;
   final String baseUrl;

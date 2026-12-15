@@ -1,6 +1,6 @@
 # University Lookup API - Dart/Flutter Client
 
-University Lookup is a university search and academic domain API covering about 12,000 institutions worldwide. Search by name and country, or pass a domain or email address to learn whether it belongs to a university, and for US institutions get IPEDS details such as control, level and highest degree, while paid plans add enrollment, admission rate and tuition.
+University Lookup is a university search and academic domain API covering about 12,000 institutions worldwide. Search by name and country, or pass a domain or email address to learn whether it belongs to a university, and for US institutions get IPEDS details such as control, level and highest degree, while paid plans add enrollment, admission rate and tuition. Searches return up to 5 results per call on the Free plan and up to 50 on paid plans.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_universitylookup.svg)](https://pub.dev/packages/apiverve_universitylookup)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_universitylookup: ^1.2.7
+  apiverve_universitylookup: ^1.2.8
 ```
 
 Then run:
